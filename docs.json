@@ -6,14 +6,23 @@
     "primary": "#0E7490"
   },
   "navigation": {
-    "groups": [
+    "tabs": [
       {
-        "group": "Get started",
-        "pages": ["index", "quickstart"]
+        "tab": "Home",
+        "pages": ["home"]
       },
       {
-        "group": "API",
-        "pages": ["rate-limits"]
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get started",
+            "pages": ["index", "quickstart"]
+          },
+          {
+            "group": "API",
+            "pages": ["rate-limits"]
+          }
+        ]
       }
     ]
   }
